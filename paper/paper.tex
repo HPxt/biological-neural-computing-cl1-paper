@@ -1,0 +1,210 @@
+% --------------------------------------------------
+% Biological Neural Computing with the CL1 Platform
+% An Energy-Efficient Paradigm for Artificial Intelligence
+%
+% Author: Henrique Peixoto
+% Affiliation: Independent Research
+%
+% Version: v1
+% Date: March 2026
+% --------------------------------------------------
+
+\documentclass[conference]{IEEEtran}
+
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{microtype}
+
+\title{Biological Neural Computing with the CL1 Platform:\\
+An Energy-Efficient Paradigm for Artificial Intelligence}
+
+\author{
+\IEEEauthorblockN{Henrique Peixoto}
+\IEEEauthorblockA{Independent Research}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+The rapid expansion of modern artificial intelligence systems has led to a substantial increase in the energy consumption of computational infrastructure. Contemporary deep learning models are typically trained and executed on large clusters of graphics processing units (GPUs), whose power requirements pose growing economic and environmental challenges.
+
+Biological neural networks cultured \textit{in vitro} represent an alternative computational substrate. These systems exhibit intrinsic synaptic plasticity, nonlinear dynamics, and extremely low energetic requirements relative to conventional digital hardware. Recent advances in electrophysiological interfaces and neuronal culture techniques have enabled experimental platforms capable of coupling living neuronal networks with digital computational environments.
+
+This work examines the architecture and computational potential of biological neural computing systems, with particular focus on the CL1 platform developed by Cortical Labs. The platform integrates living neuronal cultures with high-density microelectrode arrays and real-time runtime environments enabling bidirectional closed-loop interaction between biological networks and simulated environments.
+
+We review experimental evidence demonstrating adaptive behavior in cultured neuronal networks and discuss the energetic implications of biological computation relative to conventional GPU-based and neuromorphic computing systems.
+
+Taken together, these observations suggest that hybrid bio-digital architectures may provide a promising direction for the development of energy-efficient artificial intelligence systems while simultaneously offering new experimental platforms for investigating the principles of neural computation.
+
+\end{abstract}
+
+\begin{IEEEkeywords}
+biological neural computing, in-vitro neuronal networks, bio-digital computing, neuromorphic systems, energy-efficient artificial intelligence
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Artificial intelligence systems have experienced rapid growth in scale and complexity over the past decade. Training modern machine learning models increasingly requires clusters of GPU accelerators operating continuously for extended periods.
+
+Such computational infrastructure imposes substantial energy demands. Individual GPUs commonly operate within power envelopes ranging from several hundred watts to nearly one kilowatt depending on workload configuration.
+
+In contrast, biological nervous systems exhibit remarkable energetic efficiency. The human brain performs complex cognitive functions while consuming approximately 20 W of power.
+
+This discrepancy has motivated increasing interest in biological neural computing, an emerging paradigm in which living neuronal cultures are interfaced with digital systems to perform computational tasks.
+
+Recent advances in stem-cell-derived neuronal cultures, microelectrode array technology, and real-time electrophysiological recording systems have significantly expanded the feasibility of bio-digital neural computing platforms.
+
+\section{Energy Landscape of AI Hardware}
+
+\subsection{GPU-Based Artificial Intelligence}
+
+Modern artificial intelligence workloads rely heavily on GPU architectures optimized for large-scale matrix computation. Although these systems provide extremely high throughput, they operate at substantial power levels.
+
+\subsection{Neuromorphic Computing}
+
+Neuromorphic processors attempt to emulate the computational principles of biological neural systems using event-driven architectures and spiking neural networks. Examples include Intel's Loihi processor and IBM's TrueNorth architecture.
+
+\subsection{Biological Neural Systems}
+
+Biological neurons perform computation through electrochemical signaling mechanisms operating at extremely low energetic scales compared with conventional digital processors.
+
+\section{Order-of-Magnitude Energy Comparison}
+
+\begin{table}[h]
+\centering
+\caption{Approximate energetic scale of computational substrates}
+\begin{tabular}{l c c}
+\toprule
+Computational Substrate & Energy Scale & Reference \\
+\midrule
+GPU (deep learning) & $\sim10^{-9}$ J per operation & Hardware specifications \\
+Neuromorphic silicon & $\sim10^{-12}$ J per synaptic event & Davies et al. 2018 \\
+Biological neurons & $\sim10^{-15}$ J per spike & Attwell \& Laughlin 2001 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{CL1 Platform Architecture}
+
+The CL1 platform integrates living neuronal cultures with digital hardware to form a hybrid bio-digital computing system.
+
+\subsection{Wetware Layer}
+
+Neuronal cultures are grown on high-density microelectrode arrays forming synaptically connected networks capable of spontaneous and stimulus-driven activity.
+
+\subsection{Electrophysiological Interface}
+
+Microelectrode arrays enable bidirectional communication between neuronal networks and digital systems through electrical stimulation and extracellular recording.
+
+\subsection{Runtime Environment}
+
+Closed-loop interaction between neuronal cultures and computational environments is managed through real-time runtime software responsible for stimulation scheduling, spike acquisition, and environmental feedback.
+
+\subsection{System Power Envelope}
+
+\textbf{Hypothetical Projection}
+
+Engineering estimates suggest that integrated biological computing systems may operate within power envelopes on the order of a few watts, including incubation and electrophysiology hardware.
+
+\section{Experimental Evidence}
+
+\subsection{Closed-Loop Learning Experiments}
+
+Experimental studies demonstrate that neuronal cultures can adapt their activity in response to structured stimulation within simulated environments.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{pong_closed_loop.png}
+\caption{Closed-loop interaction between an \textit{in vitro} neuronal culture and a simulated Pong environment. Sensory input from the environment is encoded as electrical stimulation, while recorded neuronal activity is decoded to control paddle movement in real time. Adapted from Kagan et al. (2022).}
+\end{figure}
+
+\subsection{Reservoir Computing Properties}
+
+Cultured neuronal networks exhibit nonlinear dynamics and recurrent connectivity patterns consistent with reservoir computing frameworks.
+
+\section{Methods}
+
+\subsection{Neuronal Culture Preparation}
+
+Neuronal cultures are derived from primary cortical neurons or stem-cell-derived neuronal populations and grown on microelectrode arrays under controlled incubation conditions.
+
+\subsection{Electrophysiological Recording}
+
+Extracellular neural activity is recorded using microelectrode arrays capable of detecting spike activity across multiple channels.
+
+\subsection{Closed-Loop Interaction}
+
+Environmental states are encoded as electrical stimulation patterns and neuronal responses are decoded in real time to generate control signals within simulated environments.
+
+\section{Discussion}
+
+Biological neural computing represents an emerging computational paradigm capable of combining adaptive biological dynamics with digital computation.
+
+The energy efficiency of neuronal signaling suggests potential advantages for future artificial intelligence architectures.
+
+\section{Potential Applications}
+
+\begin{itemize}
+\item ultra-low-power adaptive control systems
+\item hybrid bio-digital AI infrastructure
+\item experimental neuroscience platforms
+\end{itemize}
+
+\section{Challenges}
+
+\begin{itemize}
+\item scalability of neuronal cultures
+\item long-term biological stability
+\item standardized benchmarks for biological computation
+\item ethical considerations
+\end{itemize}
+
+\section{Conclusion}
+
+Biological neural computing platforms such as CL1 demonstrate the feasibility of integrating living neuronal networks with digital computational systems.
+
+More broadly, the convergence of biological neural systems and artificial intelligence research may open new directions for sustainable computing architectures and deepen our understanding of neural computation itself.
+
+\bibliographystyle{IEEEtran}
+
+\begin{thebibliography}{10}
+
+\bibitem{Kagan2022}
+Kagan, B. J., et al.
+"In vitro neurons learn and exhibit sentience when embodied in a simulated game-world."
+Neuron, vol. 110, 2022.
+
+\bibitem{Smirnova2023}
+Smirnova, L., et al.
+"Organoid intelligence: using brain organoids to study intelligence."
+Frontiers in Science, 2023.
+
+\bibitem{Davies2018}
+Davies, M., et al.
+"Loihi: A neuromorphic manycore processor with on-chip learning."
+IEEE Micro, 2018.
+
+\bibitem{Merolla2014}
+Merolla, P., et al.
+"A million spiking-neuron integrated circuit."
+Science, 2014.
+
+\bibitem{Attwell2001}
+Attwell, D., Laughlin, S.
+"An energy budget for signaling in the grey matter of the brain."
+Journal of Cerebral Blood Flow \& Metabolism, 2001.
+
+\bibitem{Lennie2003}
+Lennie, P.
+"The cost of cortical computation."
+Current Biology, 2003.
+
+\end{thebibliography}
+
+\end{document}
